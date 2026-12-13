@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohamed Rabii Simou. Geospatial AI, historical remote sensing and coastal urban change. Explore the research, publications and teaching.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Mohamed Rabii Simou | Research Portfolio</title>
+  <link rel="stylesheet" href="portfolio.css">
+  <script type="module" src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <a class="wordmark" href="#top">Rabii Simou</a>
+    <nav aria-label="Portfolio">
+      <a href="#research">Research</a>
+      <a href="#events">Events</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="opening" id="top" aria-labelledby="intro-title">
+      <figure class="opening-map" id="hero-map"></figure>
+      <div class="opening-inner">
+        <p class="eyebrow opening-label">Geospatial research</p>
+        <h1 id="intro-title"><span>Mohamed Rabii</span><span>Simou</span></h1>
+        <p class="opening-copy">I map coastal urban change using historical imagery and computer vision.</p>
+        <p class="opening-affiliations">Nantes Université and Hassan II University of Casablanca</p>
+        <a class="action" href="#research">View research projects</a>
+      </div>
+    </section>
+    <section class="research-section" id="research" aria-labelledby="research-title">
+      <div class="wide section-heading motion-in">
+        <p class="eyebrow">Historical remote sensing</p>
+        <h2 id="research-title">Coastal change</h2>
+        <p>Building histories from aerial photographs and satellite imagery in France and Morocco.</p>
+      </div>
+      <div class="wide story-grid">
+        <div class="story-chapters" id="featured-research"></div>
+        <figure class="study-map" id="study-map" aria-label="Building chronology maps"></figure>
+      </div>
+      <div class="wide more-research" id="more-research"></div>
+    </section>
+    <section class="events" id="events" aria-labelledby="events-title">
+      <div class="wide section-heading motion-in">
+        <div class="event-head">
+          <h2 id="events-title">Conferences and events</h2>
+          <div class="event-controls" aria-label="Event gallery controls">
+            <button type="button" id="event-prev">Previous</button>
+            <button type="button" id="event-next">Next</button>
+          </div>
+        </div>
+      </div>
+      <div class="event-gallery" id="event-gallery" aria-label="Event photographs" tabindex="0"></div>
+      <div class="wide" id="event-list"></div>
+    </section>
+    <section class="records wide" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading motion-in">
+        <p class="eyebrow">Research output</p>
+        <h2 id="publications-title">Publications</h2>
+      </div>
+      <div class="publication-toolbar">
+        <div class="filters" role="group" aria-label="Filter publications">
+          <button type="button" aria-pressed="true" data-kind="all">All</button>
+          <button type="button" aria-pressed="false" data-kind="journal">Journal articles</button>
+          <button type="button" aria-pressed="false" data-kind="proceedings">Proceedings</button>
+        </div>
+        <p class="result-count" role="status" id="publication-count"></p>
+      </div>
+      <ol class="bibliography" id="publication-list"></ol>
+    </section>
+    <section class="teaching-section" id="teaching" aria-labelledby="teaching-title">
+      <div class="wide">
+        <div class="section-heading motion-in">
+          <p class="eyebrow">University courses</p>
+          <h2 id="teaching-title">Teaching</h2>
+        </div>
+        <div class="teaching-grid" id="teaching-list"></div>
+      </div>
+    </section>
+    <section class="profile" aria-labelledby="about-title">
+      <div class="wide profile-grid">
+        <figure id="profile-portrait" class="portrait"></figure>
+        <div class="profile-copy motion-in">
+          <h2 id="about-title">About me</h2>
+          <p class="profile-affiliation">Joint doctorate at Nantes Université and Hassan II University of Casablanca</p>
+          <div id="profile-summary"></div>
+          <div class="inline-actions">
+            <a href="https://orcid.org/0009-0009-4789-3620">ORCID</a>
+            <a href="mailto:simourabii19@gmail.com">Email me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wide">
+      <span>Mohamed Rabii Simou</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog"><button type="submit" class="close-dialog">Close</button></form>
+    <div id="detail-content"></div>
+  </dialog>
+</body>
+</html>
